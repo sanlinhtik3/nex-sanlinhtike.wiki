@@ -1,0 +1,1 @@
+Markdown ဆိုတာက Lightweight markup language တစ်ခုဖြစ်ပြီး သူ့မှာ format တွေတစ်ခါတည်းပါဝင်ပြီး text editor ကိုအသုံးပြုရေးဆွဲနိုင်ပါတယ်။
